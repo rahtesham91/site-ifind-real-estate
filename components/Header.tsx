@@ -19,6 +19,7 @@ export default function Header() {
     { label: dict.nav.investors, href: "/investor-services" },
     { label: dict.nav.about, href: "/about" },
     { label: dict.nav.team, href: "/team" },
+    ...(lang === "en" ? [{ label: "Blog", href: "/blog" }] : []), // blog is English only
   ] as { label: string; href: string; children?: { label: string; href: string }[] }[];
   const langButton = (
     <a

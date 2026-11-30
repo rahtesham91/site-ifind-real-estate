@@ -6,12 +6,13 @@ import { services, site, whatsappLink } from "@/lib/site";
 import { LocLink, useI18n } from "./I18nProvider";
 
 export default function Footer() {
-  const { dict } = useI18n();
+  const { dict, lang } = useI18n();
   const company = [
     { label: dict.nav.developers, href: "/developers" },
     { label: dict.nav.investors, href: "/investor-services" },
     { label: dict.nav.about, href: "/about" },
     { label: dict.nav.team, href: "/team" },
+    ...(lang === "en" ? [{ label: "Blog", href: "/blog" }] : []),
     { label: dict.nav.careers, href: "/careers" },
     { label: dict.nav.contact, href: "/contact" },
   ];

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { developers, site, team } from "@/lib/site";
 import { localize } from "@/lib/i18n";
+import { posts } from "@/lib/blog";
 
 const paths = ["/", "/off-plan", "/ready-and-luxury", "/rentals-and-leasing", "/land-buildings-hotels", "/investor-services", "/developers", "/about", "/team", "/contact", "/careers", "/privacy", "/terms", ...team.map((m) => `/team/${m.slug}`), ...developers.map((x) => `/developers/${x.slug}`)];
 
@@ -9,9 +10,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const l = localize(lang, p);
     return `${site.url}${l === "/" ? "" : l}`;
   };
-  return paths.map((p) => ({
+  const blog = [{ url: `${site.url}/blog`, lastModified: new Date() }, ...posts.map((p) => ({ url: `${site.url}/blog/${p.slug}`, lastModified: new Date(p.date) }))];
+  return [...paths.map((p) => ({
     url: u("en", p),
     lastModified: new Date(),
     alternates: { languages: { en: u("en", p), ar: u("ar", p) } },
-  }));
+  })), ...blog];
 }

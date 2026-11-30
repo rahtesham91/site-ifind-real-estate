@@ -5,6 +5,8 @@ const nextConfig = {
   async redirects() {
     // The old profile URL (before the surname was corrected) keeps working.
     return [
+      { source: "/ar/blog", destination: "/blog", permanent: true },
+      { source: "/ar/blog/:slug", destination: "/blog/:slug", permanent: true },
       { source: "/team/dario-c", destination: "/team", permanent: true },
       { source: "/ar/team/dario-c", destination: "/ar/team", permanent: true },
       { source: "/team/ehtesham-nazir", destination: "/team", permanent: true },
