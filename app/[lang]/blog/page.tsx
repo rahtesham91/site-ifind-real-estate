@@ -14,7 +14,7 @@ export const dynamicParams = false;
 
 export const metadata: Metadata = {
   title: { absolute: "Dubai Property Blog | Guides for Landlords and Investors | iFind" },
-  description: "Practical guides from iFind Real Estate on renting, buying and managing property in Dubai.",
+  description: "Practical guides from iFind Real Estate on renting, buying and managing property in Dubai, for landlords, tenants, buyers and investors.",
   alternates: { canonical: localize("en", "/blog") },
 };
 

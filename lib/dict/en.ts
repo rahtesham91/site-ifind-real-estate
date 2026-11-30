@@ -135,8 +135,8 @@ export const en = {
       back: "Back to the team",
       specialization: "Specialization",
       about: "About {name}",
-      metaTitle: "{name}, {role} | iFind Real Estate Dubai",
-      metaDescription: "{name} is {role} at iFind Real Estate LLC, Dubai. Speak with {name} about off-plan, ready and luxury property, rentals, land, buildings and hotels in the UAE.",
+      metaTitle: "{name}, {role} | iFind",
+      metaDescription: "{name}, {role} at iFind Real Estate LLC, Dubai. Speak with {name} about off-plan, ready and luxury property, rentals and land.",
       photoAlt: "{name}, {role} at iFind Real Estate",
     },
     bios: {
@@ -232,7 +232,7 @@ export const en = {
   about: {
     pageTitle: "About Us",
     pageDescription:
-      "About iFind Real Estate LLC, a Dubai brokerage helping clients buy, sell and lease property across the UAE. Meet our Founder & CEO Avaid Lateef, our Managing Director, vision, mission and values.",
+      "iFind Real Estate LLC is a Dubai brokerage helping clients buy, sell and lease property across the UAE. Meet our Founder & CEO, team, vision and values.",
     heroEyebrow: "iFind Real Estate LLC · Dubai",
     heroH1a: "About",
     heroH1b: "Us",
@@ -289,7 +289,7 @@ export const en = {
   },
   teamPage: {
     title: "Our Team",
-    description: "Meet the iFind Real Estate LLC team in Dubai: our Managing Director, directors, managers and property specialists.",
+    description: "Meet the iFind Real Estate LLC team in Dubai: our Managing Director, directors, managers and licensed property specialists in Business Bay.",
     eyebrow: "Our Team",
     h1: "The people behind iFind",
     lede: "A multinational team with a global perspective and deep local expertise, committed to personalised, honest service on every deal.",
@@ -299,7 +299,7 @@ export const en = {
   },
   contact: {
     title: "Contact Us",
-    description: "Speak with iFind Real Estate LLC in Dubai about off-plan, ready, luxury, rentals, land, buildings and hotels.",
+    description: "Speak with iFind Real Estate LLC in Business Bay, Dubai about off-plan, ready and luxury property, rentals, land, buildings and hotels. Call or WhatsApp.",
     eyebrow: "Contact Us",
     h1: "Let’s talk.",
     lede: "Tell us what you are looking for. A registered consultant will get back to you shortly.",
@@ -314,8 +314,8 @@ export const en = {
     openMap: "Open in Google Maps",
   },
   devLanding: {
-    "metaTitle": "{name} Properties Dubai | iFind Real Estate",
-    "metaDescription": "Interested in {name}? Tell iFind your budget and our brokers will compare the best {name} options and alternatives across Dubai for you. No obligation.",
+    "metaTitle": "{name}: Compare Projects in Dubai | iFind",
+    "metaDescription": "Interested in {name}? Share your budget and iFind’s brokers will compare {name} projects and alternatives in Dubai. No obligation.",
     "breadcrumb": "Developers",
     "welcomeEyebrow": "{name} · Priority Service",
     "welcomeTitle": "Your Best {name} Options, Handpicked for You.",
@@ -473,7 +473,7 @@ export const en = {
   seo: {
     "home": {
       "title": "iFind Real Estate Dubai | Off-Plan, Ready & Luxury",
-      "description": "iFind Real Estate LLC, Business Bay, Dubai. Licensed brokers for off-plan, ready and luxury properties, rentals, land, buildings and hotels. Finding Value. Building Trust."
+      "description": "iFind Real Estate LLC, Business Bay, Dubai. Licensed brokers for off-plan, ready and luxury properties, rentals, land, buildings and hotels."
     },
     "about": {
       "title": "About iFind Real Estate LLC | Dubai Real Estate Brokerage"
@@ -487,7 +487,7 @@ export const en = {
   },
   offplanPage: {
     "metaTitle": "Off-Plan Properties in Dubai | iFind Real Estate",
-    "metaDescription": "Off-plan investment in Dubai guided by comparison across developers: project and unit selection, payment plans, reservation to SPA, escrow framework, handover and after-handover support.",
+    "metaDescription": "Off-plan investment in Dubai: compare developers, projects and payment plans, from reservation to SPA, escrow, handover and after-handover support.",
     "eyebrow": "Off-Plan Properties",
     "h1": "Invest in the Future — With the Right Advice Today",
     "intro": [
@@ -640,7 +640,7 @@ export const en = {
   },
   rentalsPage: {
     "metaTitle": "Rental & Leasing in Dubai | iFind Real Estate",
-    "metaDescription": "Rent or lease residential and commercial property in Dubai with iFind. Property search, viewings, negotiation, tenancy contract and Ejari, DEWA and move-in support, renewal and move-out.",
+    "metaDescription": "Rent or lease residential and commercial property in Dubai with iFind: search, viewings, negotiation, tenancy contract, Ejari, DEWA and move-in support.",
     "eyebrow": "Rental & Leasing",
     "h1": "From Property Search to Move-In — We Handle the Journey",
     "intro": [
@@ -749,7 +749,7 @@ export const en = {
   },
   readyPage: {
     "metaTitle": "Ready & Luxury Properties in Dubai | iFind Real Estate",
-    "metaDescription": "Sell, buy or invest in ready and luxury properties in Dubai. Structured sales strategy, discreet off-market access to global buyers, and one point of contact from first consultation to transfer.",
+    "metaDescription": "Sell, buy or invest in ready and luxury property in Dubai. Sales strategy, discreet off-market access to global buyers and one point of contact.",
     "eyebrow": "Ready & Luxury Properties",
     "h1": "A Smarter Way to Sell, Buy & Invest in Dubai",
     "intro": [
@@ -856,7 +856,7 @@ export const en = {
   },
   landPage: {
     "metaTitle": "Land, Buildings & Hotels in Dubai | iFind Real Estate",
-    "metaDescription": "Private and off-market sale and acquisition of buildings, hotels, land, villas and investment assets in Dubai, coordinated from strategy and due diligence to final transfer under DLD and RERA requirements.",
+    "metaDescription": "Private and off-market sale and acquisition of land, buildings, hotels, villas and investment assets in Dubai, from due diligence to final transfer.",
     "eyebrow": "Land, Buildings & Private Investment Assets",
     "h1": "Private Access. Serious Capital. Complete Execution.",
     "statement": "Some real estate assets should not be marketed to everyone.",
@@ -1288,7 +1288,7 @@ export const en = {
   },
   investorPage: {
     "metaTitle": "Investor Advisory in Dubai | iFind Real Estate",
-    "metaDescription": "Investor advisory for Dubai real estate: investment strategy, financing coordination, due diligence, legal and contract support, end-to-end transaction management and portfolio review.",
+    "metaDescription": "Investor advisory for Dubai real estate: strategy, financing coordination, due diligence, legal support, transaction management and portfolio review.",
     "eyebrow": "Investor Advisory & Investment Solutions",
     "h1": "Strategic Property Investment. Structured for Long-Term Value.",
     "intro": [
@@ -1439,7 +1439,7 @@ export const en = {
   },
   careers: {
     metaTitle: "Careers at iFind Real Estate | Join Our Dubai Team",
-    metaDescription: "Apply for a career at iFind Real Estate LLC in Business Bay, Dubai. Send your CV for real estate consultant, sales, leasing, marketing, operations and administration roles.",
+    metaDescription: "Apply for a career at iFind Real Estate LLC in Business Bay, Dubai. Send your CV for consultant, sales, leasing, marketing and operations roles.",
     eyebrow: "Careers",
     h1: "Build your career with iFind",
     lede: "We are always glad to meet motivated people who value honesty, clarity and service. Send us your details and CV, and our team will review your application.",
@@ -1809,7 +1809,7 @@ export const en = {
   },
   terms: {
     metaTitle: "Terms & Conditions | iFind Real Estate LLC, Dubai",
-    metaDescription: "Terms & Conditions for using the iFind Real Estate LLC website and brokerage services in Dubai, including listings, fees, KYC and AML, advertising and governing law.",
+    metaDescription: "Terms & Conditions for the iFind Real Estate LLC website and brokerage services in Dubai: listings, fees, KYC and AML, advertising and governing law.",
     eyebrow: "Legal",
     h1: "Terms & Conditions",
     updated: "Last Updated: October 2026",
